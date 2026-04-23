@@ -1,0 +1,1 @@
+Dad, tech enthusiast, and longtime open source user finally sharing a few projects of my own. Motorsport and aviation are my other passions. If something I made helped you, feel free to buy me a coffee — it genuinely keeps me going!
